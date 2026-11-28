@@ -4,7 +4,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "주변 상권 분석 키트",
-  description: "가운데와 반경을 정하면 주변 상가를 업종별로 세어 주는 Next.js 키트",
+  description: "가운데와 반경을 정하면 주변 상가를 업종별로 세어 주고, 편의점 들어갈 자리를 찾아 주는 키트",
+  // 링크를 붙였을 때 뜨는 미리보기 제목·설명 (그림은 app/opengraph-image.png)
+  openGraph: { title: "주변 상권 분석 키트", description: "반경 안 상가를 업종별로 세고, 편의점 들어갈 자리를 찾아 줍니다", locale: "ko_KR", type: "website" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
