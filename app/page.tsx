@@ -17,6 +17,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type * as MLGL from "maplibre-gl";
 import { Revenue } from "./revenue";
 import { Insight } from "./insight";
+import { Convenience } from "./convenience";
 import { api, type KeyStatus } from "@/lib/keys";
 import { dormMass, findZone, outerRing, rectRing, ringArea, shrinkRing, FLOOR_H, ROOM_M2, ZONES_SOURCE, type Mass, type Zone } from "@/lib/zoning";
 
@@ -443,6 +444,7 @@ export default function Page() {
             </ol>
           </section>
         )}
+        {source && <Convenience stores={stores} center={center} radius={radius} map={mapRef.current} />}
         </>}
 
         {tab === "규모" && <ParcelPanel parcel={parcel} busy={pBusy} msg={pMsg} hasKey={!!saved.vworld} onSample={() => { setPMsg(""); showSample(); }} />}
